@@ -1,0 +1,26 @@
+name: tickwire-metatrader
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - trading
+    - metatrader
+    - mt4
+    - mt5
+    - remote
+about:
+  title: Tickwire
+  description: Connect AI agents to hosted MetaTrader 4 and 5 accounts with scoped access, idempotent trading controls, audit logs and a free sandbox
+  icon: https://tickwire.io/apple-touch-icon.png
+source:
+  project: https://github.com/Desmath3/metatrader-mcp
+remote:
+  transport_type: streamable-http
+  url: https://api.tickwire.io/mcp
+oauth:
+  - provider: tickwire-metatrader
+    secret: tickwire-metatrader.personal_access_token
+    env: TICKWIRE_METATRADER_PERSONAL_ACCESS_TOKEN
